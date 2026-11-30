@@ -1,0 +1,7 @@
+## SPDX-License-Identifier: Apache-2.0 OR LGPL-2.1-or-later
+version: "0.1.0"
+description: "mDNS / DNS-SD for AtomVM on ESP32 (NIFs of the mdns Erlang module)"
+license: "Apache-2.0 OR LGPL-2.1-or-later"
+dependencies:
+  idf: ">=5.0"
+  espressif/mdns: "==1.15.1"
