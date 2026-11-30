@@ -1,5 +1,11 @@
 # atomvm_mdns
 
+> [!WARNING]
+> **AI-generated code.** This repository was written by an AI coding assistant (Claude, Anthropic) under
+> human direction, for a personal project. It was tested on one board (ESP32-S3, AtomVM v0.6.6, ESP-IDF
+> v5.4.1), but has not been reviewed line by line by a human. Read the code before relying on it,
+> especially the C NIFs, and report issues.
+
 mDNS / DNS-SD (Zeroconf, Bonjour) for [AtomVM](https://github.com/atomvm/AtomVM) on ESP32, as an
 external ESP-IDF component: no change to AtomVM itself.
 
