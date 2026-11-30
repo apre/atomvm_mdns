@@ -70,7 +70,9 @@ static term make_atom(GlobalContext *glb, const char *name)
     }
     buf[0] = (char) len;
     memcpy(buf + 1, name, len);
-    return globalcontext_make_atom(glb, (AtomString) buf);
+    // copy: the atom table keeps the pointer of a new atom, and buf is on the stack
+    int index = globalcontext_insert_atom_maybe_copy(glb, (AtomString) buf, 1);
+    return term_from_atom_index(index);
 }
 
 static const char *esp_err_reason(esp_err_t err)
