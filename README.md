@@ -14,7 +14,7 @@ Tested with AtomVM v0.6.6, ESP-IDF v5.4.1, ESP32-S3 (Arduino Nano ESP32), espres
 ## API
 
 All functions are NIFs. Strings are binaries or charlists. Errors are `{error, Atom}`: `not_started`
-(call `start` first), `einval` (for instance a service that is already announced), `enomem`,
+(call `start` first), `einval` (for instance an instance of a service that is already announced), `enomem`,
 `not_found` (no answer before the timeout), `failed`. Arguments of the wrong type raise `badarg`.
 
 | Function | Result |

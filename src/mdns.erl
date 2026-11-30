@@ -80,7 +80,7 @@ stop() ->
 %% @doc Announces a service, for instance
 %% `add_service(<<"Fan">>, <<"_http">>, <<"_tcp">>, 80, #{<<"path">> => <<"/">>})'.
 %% `Instance' may be `undefined' (instance name of `start/2'). TXT keys and
-%% values are binaries or strings. `{error, einval}' if the service
+%% values are binaries or strings. `{error, einval}' if this instance of the service
 %% (`Type'.`Proto') is already announced.
 -spec add_service(
     Instance :: str() | undefined,
